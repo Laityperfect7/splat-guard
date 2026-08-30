@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">SplatGuard</title><desc id="desc">A conservative Gaussian scene memory for embodied robots that keeps unknown space unknown.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071019"/><stop offset=".55" stop-color="#102337"/><stop offset="1" stop-color="#18392f"/></linearGradient>
+    <linearGradient id="splat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#60a5fa"/><stop offset=".5" stop-color="#5eead4"/><stop offset="1" stop-color="#86efac"/></linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#d8fff3" stroke-opacity=".045"/></pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/><rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <g transform="translate(175 208)">
+    <path d="M0-126 109-63v126L0 126-109 63V-63Z" fill="#0b1824" stroke="#5eead4" stroke-opacity=".35" stroke-width="3"/>
+    <g fill="url(#splat)" filter="url(#glow)"><ellipse cx="-43" cy="-34" rx="27" ry="14" transform="rotate(-22 -43 -34)"/><ellipse cx="38" cy="-52" rx="20" ry="33" transform="rotate(18 38 -52)"/><ellipse cx="49" cy="30" rx="38" ry="18" transform="rotate(-12 49 30)"/><ellipse cx="-38" cy="49" rx="24" ry="36" transform="rotate(25 -38 49)"/><circle r="19"/></g>
+    <path d="M-73 72H73" stroke="#86efac" stroke-width="5" stroke-linecap="round"/><circle cx="-47" cy="72" r="7" fill="#ef5965"/><circle cx="0" cy="72" r="7" fill="#4cba88"/><circle cx="47" cy="72" r="7" fill="#4b5866"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#f2fbff"><text x="355" y="162" font-size="67" font-weight="760" letter-spacing="-2">SplatGuard</text><text x="359" y="213" font-size="24" fill="#acc8d2">Gaussian scene memory that keeps unknown space unknown.</text>
+    <g transform="translate(359 258)" font-size="15" font-weight="700"><rect width="104" height="38" rx="19" fill="#5eead4" fill-opacity=".11" stroke="#5eead4" stroke-opacity=".4"/><text x="24" y="25" fill="#91f4e2">CPU-FIRST</text><rect x="119" width="137" height="38" rx="19" fill="#86efac" fill-opacity=".10" stroke="#86efac" stroke-opacity=".38"/><text x="141" y="25" fill="#aef6c4">BOUNDED MAP</text><rect x="271" width="153" height="38" rx="19" fill="#7dd3fc" fill-opacity=".10" stroke="#7dd3fc" stroke-opacity=".38"/><text x="292" y="25" fill="#a9e4ff">TYPED QUERIES</text></g>
+  </g>
+</svg>
+
