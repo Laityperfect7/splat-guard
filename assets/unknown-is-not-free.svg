@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="350" viewBox="0 0 1040 350" role="img" aria-labelledby="title desc">
+  <title id="title">Unknown is not free</title><desc id="desc">A robot camera ray observes green free space before a red surface while unobserved space stays dark and unknown.</desc>
+  <rect width="1040" height="350" rx="18" fill="#0a1420"/><g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="45" y="52" fill="#f1f8ff" font-size="26" font-weight="750">Unknown is not free.</text><text x="45" y="80" fill="#8fa7b9" font-size="15">SplatGuard stores surface influence and ray evidence separately.</text>
+  <g transform="translate(48 119)"><path d="M0 80 85 20v120Z" fill="#60a5fa" fill-opacity=".16" stroke="#60a5fa"/><circle cx="15" cy="80" r="14" fill="#60a5fa"/><path d="M30 80H590" stroke="#48bd89" stroke-width="20" stroke-linecap="round" opacity=".85"/><rect x="575" y="25" width="35" height="110" rx="9" fill="#ef5965"/><path d="M610 80H900" stroke="#384757" stroke-width="20" stroke-linecap="round" stroke-dasharray="9 13"/></g>
+  <g transform="translate(60 305)" font-size="14" font-weight="700"><circle r="8" fill="#60a5fa"/><text x="15" y="5" fill="#a9e4ff">CAMERA</text><circle cx="180" r="8" fill="#48bd89"/><text x="195" y="5" fill="#8ee6b9">FREE EVIDENCE</text><circle cx="395" r="8" fill="#ef5965"/><text x="410" y="5" fill="#ff9aa2">SURFACE / OCCUPIED</text><circle cx="680" r="8" fill="#384757"/><text x="695" y="5" fill="#9babba">UNKNOWN</text></g></g>
+</svg>
+

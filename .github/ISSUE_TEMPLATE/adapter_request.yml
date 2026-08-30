@@ -1,0 +1,31 @@
+name: Importer or adapter request
+description: Propose one versioned asset, ROS, robot, or VLA integration.
+title: "[Adapter]: "
+labels: [adapter, needs-evidence]
+body:
+  - type: textarea
+    id: upstream
+    attributes:
+      label: Official upstream specification
+      description: Link the exact version/commit and document scale, axes, rotation, opacity, and units.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Embodied use case
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Small permissively licensed fixture and round-trip plan
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Resource, safety, and privacy limits
+    validations:
+      required: true
+

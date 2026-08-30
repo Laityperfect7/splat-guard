@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If SplatGuard supports your research, please cite the software."
+title: "SplatGuard: Conservative Gaussian Scene Memory for Embodied Vision"
+type: software
+authors:
+  - family-names: "SplatGuard contributors"
+version: 0.1.0
+date-released: 2026-08-30
+url: "https://github.com/Laityperfect7/splat-guard"
+repository-code: "https://github.com/Laityperfect7/splat-guard"
+license: MIT
+keywords:
+  - robotics
+  - embodied AI
+  - Gaussian splatting
+  - RGB-D
+  - scene memory
+

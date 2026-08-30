@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible geometry, fusion, evidence, rendering, or I/O defect.
+title: "[Bug]: "
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not upload private robot imagery, maps, credentials, or identifying spatial data. Prefer a synthetic fixture."
+  - type: input
+    id: version
+    attributes:
+      label: SplatGuard version
+      placeholder: 0.1.0 or commit SHA
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Geometry contract
+      description: Include shapes, dtypes, units, camera convention, intrinsics, pose convention, and limits.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual evidence
+    validations:
+      required: true
+
